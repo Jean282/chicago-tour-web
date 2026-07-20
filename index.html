@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicago Tour VR</title>
+
+    <!-- Favicon de Kuromi -->
+    <link rel="icon" href="./img/kuromi-logo.png" type="image/png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="./img/kuromi-logo.png" alt="Logo Izquierda" class="logo-icon">
+            <div class="logo">KurumiEntertainment</div>
+            <img src="./img/kuromi-chibi-right.png" alt="Logo Derecha" class="logo-icon">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#detalles">Detalles</a></li>
+            <li><a href="#resenas">Reseñas</a></li>
+            <li><a href="#faq">Preguntas</a></li>
+        </ul>
+    </nav>
+
+    <!-- Cabecera principal -->
+    <header id="inicio" class="hero-section fade-in">
+        <div class="hero-text">
+            <h1>CHICAGO TOUR</h1>
+            <p class="intro-text">Explora la ciudad de noche con total libertad. Una experiencia inmersiva de realidad virtual diseñada para llevar el realismo urbano a otro nivel, todo desde la comodidad de tu pantalla.</p>
+        </div>
+
+        <div class="hero-image-container">
+            <img src="./img/chicago-vista.png" alt="Vista nocturna de Chicago" class="hero-image">
+        </div>
+    </header>
+
+    <!-- Sección Detalles y Descarga con Kurumi de fondo -->
+    <section id="detalles" class="unity-download-section fade-in">
+
+        <!-- GIF de Kurumi difuminado al fondo -->
+        <img src="./img/kurumi-riendo.fondo-detalle.gif" alt="Kurumi riendo" class="kurumi-bg">
+
+        <!-- Contenedor del video con tu URL personalizada -->
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/Vk1NNhX14Cs?si=fInp5vwxCIsxc5e_" title="Video de presentación" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+
+        <div class="unity-text">
+            <h2>Descubre la Experiencia</h2>
+            <p>Olvida las configuraciones complicadas. Todo el entorno virtual está mapeado para que la navegación sea de forma íntegra usando tu teclado. Recorre las calles iluminadas por neón, observa los enormes edificios y descubre cada rincón con un rendimiento súper fluido.</p>
+
+            <button id="downloadBtn" class="btn-unity">DESCARGAR CHICAGO TOUR →</button>
+            <p id="downloadMessage" class="hidden-msg">¡Descargando el ejecutable! Preparando tu recorrido...</p>
+        </div>
+    </section>
+
+    <!-- Sección de Reseñas (Carrusel) -->
+    <section id="resenas" class="reviews-section fade-in">
+        <h2>Lo que dicen nuestros usuarios por el mundo</h2>
+
+        <div class="carousel-wrapper">
+            <div class="carousel-track" id="reviewTrack">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Increíble aplicación. Los mapas 3D son espectaculares y la inmersión es total."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-blue">M</div>
+                        <div class="user-details"><span class="name">María G.</span><span class="role">Turista</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The lighting is absolutely stunning. Great Unity optimization for PC."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-purple">J</div>
+                        <div class="user-details"><span class="name">John D.</span><span class="role">Gamer (USA)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★☆</div>
+                    <p>"Muito bom! Os controles pelo teclado são muito fáceis e intuitivos de usar."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-green">A</div>
+                        <div class="user-details"><span class="name">Ana S.</span><span class="role">Diseñadora (Brasil)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"夜のシカゴの雰囲気が最高です。素晴らしいVR体験！"</p>
+                    <div class="user-info">
+                        <div class="avatar bg-red">K</div>
+                        <div class="user-details"><span class="name">Kenji T.</span><span class="role">Estudiante (Japón)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Une immersion totale, les graphismes de nuit sont magnifiques à Chicago."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-blue">P</div>
+                        <div class="user-details"><span class="name">Pierre L.</span><span class="role">Dev (Francia)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Vivo en Chicago y esta app me ha enseñado cosas nuevas de mi ciudad. 10/10."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-yellow">L</div>
+                        <div class="user-details"><span class="name">Laura T.</span><span class="role">Local (Chicago)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★☆</div>
+                    <p>"Sehr realistisch und flüssig. Tolle Arbeit mit der Tastatursteuerung!"</p>
+                    <div class="user-info">
+                        <div class="avatar bg-purple">H</div>
+                        <div class="user-details"><span class="name">Hans M.</span><span class="role">Tester (Alemania)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"细节非常棒，键盘控制也很流畅。超级喜欢！"</p>
+                    <div class="user-info">
+                        <div class="avatar bg-green">W</div>
+                        <div class="user-details"><span class="name">Wei C.</span><span class="role">Usuario (China)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Потрясающая графика и атмосфера ночного города. Отличный проект."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-blue">I</div>
+                        <div class="user-details"><span class="name">Ivan K.</span><span class="role">Ingeniero (Rusia)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Un'esperienza VR fantastica. Sembra davvero di camminare per le strade."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-red">G</div>
+                        <div class="user-details"><span class="name">Giulia R.</span><span class="role">Arquitecta (Italia)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"밤거리의 네온사인이 정말 아름답습니다. 완벽한 투어입니다."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-purple">J</div>
+                        <div class="user-details"><span class="name">Ji-Woo</span><span class="role">Turista (Corea)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★☆</div>
+                    <p>"I can't believe how smooth this runs. The neon lights look so realistic."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-yellow">S</div>
+                        <div class="user-details"><span class="name">Sarah W.</span><span class="role">Gamer (UK)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Me encantó la fluidez del movimiento. Se nota que optimizaron bien."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-blue">C</div>
+                        <div class="user-details"><span class="name">Carlos R.</span><span class="role">Ingeniero (Perú)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"A escala dos prédios faz você se sentir realmente lá dentro."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-green">M</div>
+                        <div class="user-details"><span class="name">Marcos V.</span><span class="role">Usuario (Portugal)</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"L'ambiance sonore et visuelle est parfaite. Bravo à l'équipe."</p>
+                    <div class="user-info">
+                        <div class="avatar bg-red">S</div>
+                        <div class="user-details"><span class="name">Sophie M.</span><span class="role">Estudiante (Canadá)</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Preguntas Frecuentes -->
+    <section id="faq" class="faq-section fade-in">
+        <div class="faq-header">
+            <h2>Preguntas frecuentes</h2>
+            <div class="faq-controls">
+                <button id="expandAllBtn" class="btn-faq-outline">Expandir todo</button>
+                <button id="collapseAllBtn" class="btn-faq-outline" style="display: none;">Colapsar todo</button>
+            </div>
+        </div>
+
+        <div class="faq-list">
+            <!-- 5 Preguntas Visibles por Defecto -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="faq-num">01/</span>
+                    <span class="faq-text">¿De qué trata el proyecto Chicago Tour VR?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Es una experiencia inmersiva de realidad virtual creada para recorrer libremente una recreación nocturna de la ciudad de Chicago. Está diseñado para ofrecer turismo virtual, apreciación arquitectónica y una experiencia relajante sin salir de tu cuarto.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="faq-num">02/</span>
+                    <span class="faq-text">¿Necesito lentes de realidad virtual o cascos especiales?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>¡Para nada! Todo el entorno está mapeado y configurado de forma íntegra para que la navegación sea 100% mediante tu teclado y tu pantalla. Es accesible para cualquier usuario de PC.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="faq-num">03/</span>
+                    <span class="faq-text">¿Cuáles son los requisitos mínimos para que corra fluido?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>El proyecto está altamente optimizado. Solo necesitas un procesador de gama media (Core i3 o Ryzen 3 equivalente), al menos 8GB de RAM y gráficos integrados modernos o una tarjeta gráfica dedicada básica.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="faq-num">04/</span>
+                    <span class="faq-text">¿Qué ventajas me da usar este software?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Te permite conocer el entorno urbano de una de las ciudades más icónicas del mundo sin costos de viaje. Es ideal para estudiantes de diseño, turismo o cualquiera que busque una inmersión visual con iluminación realista de estilo nocturno.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="faq-num">05/</span>
+                    <span class="faq-text">¿Tiene algún costo descargar la experiencia?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Es totalmente gratis. Chicago Tour VR fue desarrollado puramente en Unity como un proyecto de ingeniería de software para brindar una herramienta accesible a todos.</p>
+                </div>
+            </div>
+
+            <!-- 10 Preguntas Ocultas (Se muestran al dar clic en Expandir todo) -->
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">06/</span>
+                    <span class="faq-text">¿Se requiere conexión a internet para usarlo?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>No, una vez que descargas el instalador y tienes los archivos locales en tu PC, toda la exploración es offline.</p>
+                </div>
+            </div>
+
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">07/</span>
+                    <span class="faq-text">¿En qué motor gráfico fue desarrollado?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Todo el desarrollo, modelado de texturas e iluminación fue trabajado utilizando Unity Engine, aprovechando su tecnología de renderizado para luces de neón nocturnas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">08/</span>
+                    <span class="faq-text">¿Puedo entrar al interior de los edificios?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>En esta versión actual, el enfoque principal es la exploración exterior de las calles y la apreciación de las enormes fachadas, por lo que los interiores no son accesibles.</p>
+                </div>
+            </div>
+
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">09/</span>
+                    <span class="faq-text">¿Qué controles se usan para moverse?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Usas las clásicas teclas W, A, S, D para caminar y el movimiento del ratón para girar la cámara. Es súper intuitivo y fácil de agarrar el ritmo.</p>
+                </div>
+            </div>
+
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">10/</span>
+                    <span class="faq-text">¿Es compatible con sistemas Mac o Linux?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Por ahora el ejecutable está compilado exclusivamente para entornos Windows. Esperamos poder ampliar la compatibilidad más adelante.</p>
+                </div>
+            </div>
+
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">11/</span>
+                    <span class="faq-text">¿Cuánto espacio ocupa en el disco duro?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Gracias a nuestra optimización extrema, el programa no superará unos cuantos cientos de megas en tu computadora. Nada pesado.</p>
+                </div>
+            </div>
+
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">12/</span>
+                    <span class="faq-text">¿Hay interacciones con personajes o solo escenarios?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>El diseño de esta versión prioriza la inmersión arquitectónica. Es una experiencia contemplativa orientada a disfrutar de la ciudad en solitario sin distracciones.</p>
+                </div>
+            </div>
+
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">13/</span>
+                    <span class="faq-text">¿Tiene ciclo de día y noche?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>La experiencia se mantiene en un ciclo nocturno fijo, ya que esto resalta mejor el sistema de luces, letreros y reflejos característicos de la vida urbana moderna.</p>
+                </div>
+            </div>
+
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">14/</span>
+                    <span class="faq-text">¿Planean agregar más ciudades en el futuro?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Nuestra meta inmediata es pulir Chicago al 100%, pero el código está preparado para ser escalable, así que otras metrópolis son muy posibles a largo plazo.</p>
+                </div>
+            </div>
+
+            <div class="faq-item extra-faq">
+                <div class="faq-question">
+                    <span class="faq-num">15/</span>
+                    <span class="faq-text">¿Dónde puedo reportar algún bug o problema técnico?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Puedes contactarnos directamente a través de las redes de KurumiEntertainment o dejar un mensaje en el foro oficial de desarrollo de la universidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
